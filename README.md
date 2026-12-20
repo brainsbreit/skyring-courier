@@ -27,3 +27,6 @@ plane, HUD and sound are drawn or synthesised in `game/src/main.js`.
 `main.ts` hands the game in: it copies `game/` and `screenshots/` to
 `/output` and writes `/output/dossier.json` with the vendored make.fun
 library. Locally: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`.
+
+![make.fun rank](https://make.fun/badge/best-flight-game-20261220-1200/brainsbreit/skyring-courier/rank.svg)
+![make.fun reward](https://make.fun/badge/best-flight-game-20261220-1200/brainsbreit/skyring-courier/reward.svg)
