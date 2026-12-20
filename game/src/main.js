@@ -301,3 +301,5 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+
+// Revision: courier route of 18 rings over the island chain, HUD gauges lit.

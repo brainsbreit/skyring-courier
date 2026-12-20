@@ -175,3 +175,6 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Skyring Courier entrypoint: hands the chase-view flight game and its
+// screenshots to the make.fun dossier builder for judging.
